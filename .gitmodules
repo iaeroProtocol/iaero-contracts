@@ -1,0 +1,36 @@
+[submodule "packages/aero-stake-vault/lib/forge-std"]
+	path = packages/aero-stake-vault/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std.git
+[submodule "packages/aero-stake-deposit/lib/forge-std"]
+	path = packages/aero-stake-deposit/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std.git
+[submodule "packages/reward-piping/lib/forge-std"]
+	path = packages/reward-piping/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std.git
+[submodule "packages/staking-v2/lib/forge-std"]
+	path = packages/staking-v2/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std.git
+[submodule "packages/staking-v2/lib/openzeppelin-contracts"]
+	path = packages/staking-v2/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts.git
+[submodule "packages/liq-staking-v4/lib/forge-std"]
+	path = packages/liq-staking-v4/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std.git
+[submodule "packages/liq-staking-v4/lib/openzeppelin-contracts"]
+	path = packages/liq-staking-v4/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts.git
+[submodule "packages/core-and-legacy/lib/forge-std"]
+	path = packages/core-and-legacy/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std.git
+[submodule "packages/core-and-legacy/lib/openzeppelin-contracts"]
+	path = packages/core-and-legacy/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts.git
+[submodule "packages/reward-swapper/lib/forge-std"]
+	path = packages/reward-swapper/lib/forge-std
+	url = https://github.com/foundry-rs/forge-std.git
+[submodule "packages/reward-swapper/lib/openzeppelin-contracts"]
+	path = packages/reward-swapper/lib/openzeppelin-contracts
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts.git
+[submodule "packages/core-and-legacy/lib/openzeppelin-contracts-5.4"]
+	path = packages/core-and-legacy/lib/openzeppelin-contracts-5.4
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts.git

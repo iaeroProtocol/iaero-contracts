@@ -1,0 +1,50 @@
+# Default profile matches RewardsHarvesterV2, EpochStakingDistributor, stiAero,
+# LIQStakingDistributorV2, TreasuryDistributor, PermalockVault_V5, and VotingManagerOptimised.
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.24"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+via_ir = true
+remappings = [
+    "@openzeppelin/=lib/openzeppelin-contracts/",
+    "forge-std/=lib/forge-std/src/",
+]
+
+# Exact deployment profile for iAEROToken and LIQToken (OZ v5.4.0, paris, via_ir = false)
+[profile.tokens]
+evm_version = "paris"
+optimizer = true
+optimizer_runs = 200
+via_ir = false
+remappings = [
+    "@openzeppelin/=lib/openzeppelin-contracts-5.4/",
+    "forge-std/=lib/forge-std/src/",
+]
+skip = ["src/RewardsHarvesterV2.sol", "src/LIQLinearVester.sol", "src/legacy/**", "test/**"]
+
+# Exact deployment profile for LIQLinearVester (OZ v5.4.0, cancun, optimizer = false, via_ir = false)
+[profile.vester]
+evm_version = "cancun"
+optimizer = false
+via_ir = false
+remappings = [
+    "@openzeppelin/=lib/openzeppelin-contracts-5.4/",
+    "forge-std/=lib/forge-std/src/",
+]
+skip = ["src/iAEROToken.sol", "src/LIQToken.sol", "src/RewardsHarvesterV2.sol", "src/legacy/**", "test/**"]
+
+# Exact deployment profile for legacy iAEROAutoUSDCVault (custom yul optimizerSteps)
+[profile.auto_usdc]
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+via_ir = true
+
+[profile.auto_usdc.optimizer_details.yulDetails]
+stackAllocation = true
+optimizerSteps = "dhfoDgvulfnTUtnIf"

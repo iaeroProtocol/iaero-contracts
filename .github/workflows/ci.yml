@@ -1,0 +1,38 @@
+name: Build & Test Contracts
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  foundry:
+    name: Build & Test (${{ matrix.package }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        package:
+          - aero-stake-vault
+          - aero-stake-deposit
+          - reward-piping
+          - staking-v2
+          - liq-staking-v4
+          - core-and-legacy
+          - reward-swapper
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Install Foundry
+        uses: foundry-rs/foundry-toolchain@v1
+
+      - name: Build
+        working-directory: packages/${{ matrix.package }}
+        run: forge build --sizes
+
+      - name: Test
+        working-directory: packages/${{ matrix.package }}
+        run: forge test -vv
